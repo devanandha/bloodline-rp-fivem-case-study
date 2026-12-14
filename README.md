@@ -24,7 +24,7 @@ Key areas included:
 
 ## My Contribution
 
-I built Bloodline RP independently as a practical development project, learning from documentation, tutorials, FiveM resources, and experimentation while carrying out the server build, configuration, integration, testing, and customisation myself.
+I developed Bloodline RP for Noufal, a streamer. As the sole server developer, I handled the build, configuration, integration, testing and customisation. I drew on documentation, tutorials, existing FiveM resources and AI assistance.
 
 My contribution included:
 
@@ -336,4 +336,4 @@ This repository is a retrospective technical case study documenting the server's
 
 **Project:** Bloodline RP  
 **Platform:** FiveM / GTA V  
-**Role:** Independent builder, developer, integrator, server operator and community administrator
+**Role:** Sole server developer, integrator, server operator and community administrator

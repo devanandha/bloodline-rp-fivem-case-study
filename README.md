@@ -24,7 +24,7 @@ Key areas included:
 
 ## My Contribution
 
-I developed Bloodline RP for Noufal, a streamer. As the sole server developer, I handled the build, configuration, integration, testing and customisation. I drew on documentation, tutorials, existing FiveM resources and AI assistance.
+I developed Bloodline RP for Noufal, a streamer (Gundu Gaming). As the sole server developer, I handled the build, configuration, integration, testing and customisation. I drew on documentation, tutorials, existing FiveM resources and AI assistance.
 
 My contribution included:
 
